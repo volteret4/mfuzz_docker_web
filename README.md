@@ -2,6 +2,8 @@
 
 Una aplicación web para explorar y gestionar tu colección de música, ahora completamente unificada en un solo servidor con soporte para Docker.
 
+**[Instalación](#instalación-y-uso)** · **[Uso](#funcionalidades)** · [Documentación](https://volteret4.github.io/docs/proyectos/mfuzz_docker_web/)
+
 ## 🏗️ Arquitectura Unificada
 
 - **Servidor único**: Todo funciona en un mismo contenedor/servidor
@@ -31,17 +33,14 @@ music-web-explorer/
 └── README_UNIFIED.md        # Esta documentación
 ```
 
-## 🚀 Instalación y Uso
+## Instalación y uso
 
 ### Opción 1: Con Docker (Recomendado)
 
-1. **Clonar o copiar archivos**:
+1. **Clonar el repositorio**:
    ```bash
-   # Crear directorio del proyecto
-   mkdir music-web-explorer
-   cd music-web-explorer
-   
-   # Copiar todos los archivos del proyecto aquí
+   git clone https://github.com/volteret4/mfuzz_docker_web.git
+   cd mfuzz_docker_web
    ```
 
 2. **Ajustar docker-compose.yml**:
@@ -80,7 +79,7 @@ music-web-explorer/
    sudo apt install python3 python3-pip sqlite3
    
    # Dependencias Python
-   pip3 install -r requirements.txt
+   pip3 install -r docker/requirements.txt
    ```
 
 2. **Configurar config.ini**:
@@ -178,7 +177,7 @@ volumes:
 - **Nginx**: Proxy reverso y archivos estáticos
 - **Flask**: API y lógica de aplicación
 
-## 🔧 Funcionalidades
+## Funcionalidades
 
 ### Características Principales
 
